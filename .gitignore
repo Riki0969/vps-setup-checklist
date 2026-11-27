@@ -1,0 +1,9 @@
+# Filled-in client checklists must never be published
+clients/
+*-filled.md
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
