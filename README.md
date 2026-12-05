@@ -75,7 +75,7 @@ Commands prefixed with `$` run on **your computer**, commands without a prefix r
 ## About
 
 I'm a System Administration & Cybersecurity student offering VPS setup, Docker deployments and Python automation as a freelancer.
-Need this done for your server? Contact me on [Fiverr](https://www.fiverr.com/YOUR_FIVERR_USERNAME) or [Upwork](https://www.upwork.com/freelancers/YOUR_UPWORK_ID).
+Need this done for your server? Contact me on [Fiverr](https://www.fiverr.com/matrix0393) or [Upwork](https://www.upwork.com/freelancers/~01a4c7bf7079392d3d).
 
 ## License
 
