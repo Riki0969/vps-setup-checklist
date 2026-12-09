@@ -4,7 +4,7 @@
 
 **Goal:** automatically ban IPs that repeatedly fail to authenticate.
 
-> ⚡ **Automated by** [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening)
+> ⚡ **Automated by** [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening)
 
 With key-only SSH, brute force cannot succeed, but fail2ban still cuts log noise and resource waste, and protects any other service you add later (web logins, mail).
 

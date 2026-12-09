@@ -4,7 +4,7 @@
 
 **Goal:** deny everything incoming except the services you actually offer.
 
-> ⚡ **Automated by** [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening) (`-a 80/tcp -a 443/tcp` for extra ports)
+> ⚡ **Automated by** [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening) (`-a 80/tcp -a 443/tcp` for extra ports)
 
 ## 3.1 Rules first, enable last
 

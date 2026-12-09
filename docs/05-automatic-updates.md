@@ -4,7 +4,7 @@
 
 **Goal:** security patches are installed every day without anyone logging in.
 
-> ⚡ **Automated by** [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening) (`--auto-reboot 03:30` to allow reboots)
+> ⚡ **Automated by** [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening) (`--auto-reboot 03:30` to allow reboots)
 
 ## 5.1 Enable unattended-upgrades
 

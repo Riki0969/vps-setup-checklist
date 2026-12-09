@@ -4,7 +4,7 @@
 
 **Goal:** serve one or more web apps over HTTPS with certificates that renew themselves.
 
-> ⚡ **Automated by** [docker-nginx-ssl-stack](https://github.com/Riki0969/docker-nginx-ssl-stack)
+> ⚡ **Automated by** [docker-nginx-ssl-stack](https://github.com/riccardocosta-dev/docker-nginx-ssl-stack)
 
 ## 7.1 DNS first
 
@@ -23,7 +23,7 @@ $ dig +short app.example.com      # must print SERVER_IP
 ## 7.3 Deploy
 
 ```bash
-git clone https://github.com/Riki0969/docker-nginx-ssl-stack.git
+git clone https://github.com/riccardocosta-dev/docker-nginx-ssl-stack.git
 cd docker-nginx-ssl-stack
 cp .env.example .env
 nano .env                # DOMAIN=app.example.com, LETSENCRYPT_EMAIL=you@example.com

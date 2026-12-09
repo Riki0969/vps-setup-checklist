@@ -19,14 +19,14 @@ This is the exact process I follow for every client server. Each step explains *
 | # | Step | Time | Automated by |
 |---|------|------|--------------|
 | 1 | [Initial access and system update](docs/01-initial-access.md) | 5 min | |
-| 2 | [Sudo user and SSH keys](docs/02-users-and-ssh.md) | 10 min | [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening) |
-| 3 | [Firewall (UFW)](docs/03-firewall.md) | 5 min | [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening) |
-| 4 | [Brute-force protection (fail2ban)](docs/04-fail2ban.md) | 5 min | [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening) |
-| 5 | [Automatic security updates](docs/05-automatic-updates.md) | 5 min | [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening) |
+| 2 | [Sudo user and SSH keys](docs/02-users-and-ssh.md) | 10 min | [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening) |
+| 3 | [Firewall (UFW)](docs/03-firewall.md) | 5 min | [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening) |
+| 4 | [Brute-force protection (fail2ban)](docs/04-fail2ban.md) | 5 min | [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening) |
+| 5 | [Automatic security updates](docs/05-automatic-updates.md) | 5 min | [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening) |
 | 6 | [Docker Engine](docs/06-docker.md) | 10 min | |
-| 7 | [Reverse proxy and HTTPS](docs/07-reverse-proxy-ssl.md) | 15 min | [docker-nginx-ssl-stack](https://github.com/Riki0969/docker-nginx-ssl-stack) |
-| 8 | [Backups (3-2-1)](docs/08-backups.md) | 15 min | [docker-nginx-ssl-stack](https://github.com/Riki0969/docker-nginx-ssl-stack), [python-automation-toolkit](https://github.com/Riki0969/python-automation-toolkit) |
-| 9 | [Monitoring and alerts](docs/09-monitoring.md) | 10 min | [python-automation-toolkit](https://github.com/Riki0969/python-automation-toolkit) |
+| 7 | [Reverse proxy and HTTPS](docs/07-reverse-proxy-ssl.md) | 15 min | [docker-nginx-ssl-stack](https://github.com/riccardocosta-dev/docker-nginx-ssl-stack) |
+| 8 | [Backups (3-2-1)](docs/08-backups.md) | 15 min | [docker-nginx-ssl-stack](https://github.com/riccardocosta-dev/docker-nginx-ssl-stack), [python-automation-toolkit](https://github.com/riccardocosta-dev/python-automation-toolkit) |
+| 9 | [Monitoring and alerts](docs/09-monitoring.md) | 10 min | [python-automation-toolkit](https://github.com/riccardocosta-dev/python-automation-toolkit) |
 | 10 | [Handover and maintenance](docs/10-maintenance.md) | 10 min | |
 
 **Total: about 90 minutes** for a fully configured server, most of it verification.
@@ -39,14 +39,14 @@ If you just want the result, these commands cover steps 2 to 8:
 
 ```bash
 # Steps 2-5: hardening (run as root on the new server)
-git clone https://github.com/Riki0969/linux-server-hardening.git
+git clone https://github.com/riccardocosta-dev/linux-server-hardening.git
 sudo ./linux-server-hardening/harden.sh --user deploy -K /root/deploy.pub -p 2222 -a 80/tcp -a 443/tcp
 
 # Step 6: Docker (as the new user, after logging in again)
 curl -fsSL https://get.docker.com | sudo sh && sudo usermod -aG docker deploy
 
 # Steps 7-8: reverse proxy, HTTPS, volume backups
-git clone https://github.com/Riki0969/docker-nginx-ssl-stack.git && cd docker-nginx-ssl-stack
+git clone https://github.com/riccardocosta-dev/docker-nginx-ssl-stack.git && cd docker-nginx-ssl-stack
 cp .env.example .env && nano .env && docker compose up -d --build
 ```
 

@@ -4,7 +4,7 @@
 
 **Goal:** stop using root, log in only with SSH keys, and reduce the noise from bots scanning port 22.
 
-> ⚡ **Automated by** [linux-server-hardening](https://github.com/Riki0969/linux-server-hardening): `sudo ./harden.sh --user deploy -K key.pub -p 2222`
+> ⚡ **Automated by** [linux-server-hardening](https://github.com/riccardocosta-dev/linux-server-hardening): `sudo ./harden.sh --user deploy -K key.pub -p 2222`
 
 ## 2.1 Create the admin user
 

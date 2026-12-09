@@ -4,7 +4,7 @@
 
 **Goal:** be able to rebuild the server and its data after a mistake, a compromise or a provider failure.
 
-> ⚡ **Automated by** [docker-nginx-ssl-stack](https://github.com/Riki0969/docker-nginx-ssl-stack) (`scripts/backup-volumes.sh`) and [python-automation-toolkit](https://github.com/Riki0969/python-automation-toolkit) (`folder_backup.py`)
+> ⚡ **Automated by** [docker-nginx-ssl-stack](https://github.com/riccardocosta-dev/docker-nginx-ssl-stack) (`scripts/backup-volumes.sh`) and [python-automation-toolkit](https://github.com/riccardocosta-dev/python-automation-toolkit) (`folder_backup.py`)
 
 ## 8.1 The 3-2-1 rule
 

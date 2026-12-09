@@ -4,7 +4,7 @@
 
 **Goal:** find out about problems before the client (or their customers) do.
 
-> ⚡ **Automated by** [python-automation-toolkit](https://github.com/Riki0969/python-automation-toolkit) (`site_monitor.py`)
+> ⚡ **Automated by** [python-automation-toolkit](https://github.com/riccardocosta-dev/python-automation-toolkit) (`site_monitor.py`)
 
 ## 9.1 Uptime alerts on Telegram
 
